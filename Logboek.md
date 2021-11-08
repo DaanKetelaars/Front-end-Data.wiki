@@ -1,1 +1,1 @@
-Hier een soort "dagboek" van mijn ervaring voor elke dag per week. 
+Mijn dagelijkse "dagboek". Hierin een korte samenvatting van de dag en een reflectie.
