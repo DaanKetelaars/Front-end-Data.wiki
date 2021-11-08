@@ -13,5 +13,6 @@ Hierin is mijn wekelijkse proces te vinden voor dit onderdeel. Ik zal per dag ko
 # Documentatie
 * [Starten met D3 & SVG](https://github.com/DaanKetelaars/Front-end-Data/wiki/starten-met-D3-&-SVG)
 # Bronnenlijst
+* [Bronnenlijst](https://github.com/DaanKetelaars/Front-end-Data/wiki/Bronnenlijst)
 # Beoordeling
 * [Rubic](https://github.com/DaanKetelaars/Front-end-Data/wiki/Rubic)
