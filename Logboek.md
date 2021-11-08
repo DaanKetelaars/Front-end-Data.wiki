@@ -1,1 +1,1 @@
-dhfbf
+Hier een soort "dagboek" van mijn ervaring voor elke dag per week. 
