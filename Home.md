@@ -7,4 +7,4 @@ Functional programming is het eerste onderdeel van de information design tech tr
 # Logboek 📓
 
 ### Week 1
-* starting with D3 & SVG
+* [Starten met D3 & SVG](https://github.com/DaanKetelaars/Front-end-Data/wiki/starten-met-D3-&-SVG)
