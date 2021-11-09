@@ -9,3 +9,9 @@ Vandaag hebben wij van Vincent een korte intro gekregen in SVG en CSS animaties.
 
 ### Reflectie:
 Zelf was ik al bekend met SVG en CSS animaties. SVG was nog even wennen en zoeken, hier heb ik niet heel vaak mee gewerkt. Toch was het wel te doen. CSS animaties was geen probleem, alleen even wat opfrissen omdat ik het een tijdje niet meer gebruikt had. Uiteindelijk is de SVG aanmaken en animatie goed gelukt en zonder enige problemen. Morgen beginnen met D3, daar kijk ik wel erg naar uit. Dat wordt wel een uitdaging...
+
+## Dinsdag 09-11-2021
+
+### Samenvatting:
+
+### Reflectie:
