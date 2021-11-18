@@ -6,6 +6,7 @@
 
 # Documentatie
 * [Starten met D3 & SVG](https://github.com/DaanKetelaars/Front-end-Data/wiki/starten-met-D3-&-SVG)
+* [Introductie en live coding D3](https://github.com/DaanKetelaars/Front-end-Data/wiki/Introductie-en-live-coding-D3)
 
 # Bronnenlijst
 * [Bronnenlijst](https://github.com/DaanKetelaars/Front-end-Data/wiki/Bronnenlijst)
