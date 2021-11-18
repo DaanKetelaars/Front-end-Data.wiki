@@ -60,8 +60,7 @@ Super handig natuurlijk, maar één ding, wat doet enter nou? .enter() zorgt voo
 )
 ```
 en hier een korte uitleg die voor mij verhelderend was over de .enter() function.
-
-_.enter() creates the initial join of data to elements, creating one circle element for every data element in the array._
+> .enter() creates the initial join of data to elements, creating one circle element for every data element in the array.
 
 bron 👉 [http://bl.ocks.org/alansmithy/e984477a741bc56db5a5](http://bl.ocks.org/alansmithy/e984477a741bc56db5a5)
 
